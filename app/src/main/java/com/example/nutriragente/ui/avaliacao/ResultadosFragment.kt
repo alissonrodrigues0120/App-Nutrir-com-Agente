@@ -95,7 +95,8 @@ class ResultadosFragment : Fragment(R.layout.screen_resultados) {
         binding.tvNutritionalStatus.text = crianca.statusNutricional
 
         when {
-            crianca.statusNutricional.contains("Sobrepeso", true) || 
+            crianca.statusNutricional.contains("Risco de sobrepeso", true) ||
+            crianca.statusNutricional.contains("Sobrepeso", true) ||
             crianca.statusNutricional.contains("Obesidade", true) -> {
                 binding.cardStatusResult.setCardBackgroundColor(requireContext().getColor(R.color.yellow_alert))
                 binding.tvStatusTitle.text = "Atenção!"
@@ -111,7 +112,7 @@ class ResultadosFragment : Fragment(R.layout.screen_resultados) {
             else -> {
                 binding.cardStatusResult.setCardBackgroundColor(requireContext().getColor(R.color.teal_700))
                 binding.tvStatusTitle.text = "Tudo certo!"
-                binding.tvStatusDescription.text = "Sua criança está com o peso adequado."
+                binding.tvStatusDescription.text = "Sua criança está com eutrofia."
                 binding.ivDoctorResult.setImageResource(R.drawable.enfermeira_1)
             }
         }

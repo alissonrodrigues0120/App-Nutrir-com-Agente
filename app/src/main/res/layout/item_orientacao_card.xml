@@ -43,13 +43,13 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
 
-            android:layout_marginTop="8dp"
+            android:layout_marginTop="@dimen/spacing_sm"
 
             android:gravity="center"
 
             android:text="Técnica de amamentação"
             android:textColor="#292544"
-            android:textSize="14sp"
+            android:textSize="@dimen/text_size_sm"
             android:textStyle="bold"
 
             android:maxLines="2"

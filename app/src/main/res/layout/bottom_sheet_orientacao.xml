@@ -27,10 +27,10 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:layout_marginStart="16dp"
+            android:layout_marginStart="@dimen/spacing_lg"
             android:text="Técnica de amamentação"
             android:textColor="#292544"
-            android:textSize="20sp"
+            android:textSize="@dimen/text_size_xl"
             android:textStyle="bold" />
 
     </LinearLayout>

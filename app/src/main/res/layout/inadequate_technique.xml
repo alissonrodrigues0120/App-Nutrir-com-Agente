@@ -39,17 +39,14 @@
 
                     <TextView
                         android:id="@+id/tvTextoPrincipal"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:layout_marginStart="@dimen/spacing_lg"
                         android:text="@string/ntecnica2" />
 
                     <ImageView
                         android:id="@+id/feeding_child_image"
-                        android:layout_width="@dimen/image_size_md"
-                        android:layout_height="@dimen/image_size_md"
-                        android:layout_gravity="center"
-                        android:layout_marginVertical="@dimen/spacing_sm"
+                        style="@style/ImageCenter"
                         android:adjustViewBounds="true"
                         android:scaleType="fitCenter"
                         android:src="@drawable/mae_com_dor" />

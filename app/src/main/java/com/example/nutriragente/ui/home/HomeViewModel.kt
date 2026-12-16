@@ -41,6 +41,20 @@ class HomeViewModel @Inject constructor(
 
     private val userId get() = auth.currentUser?.uid
 
+    init {
+        if (!statusMigrado) {
+            viewModelScope.launch {
+                val result = repository.migrarStatusNutricional()
+                if (result.isSuccess) statusMigrado = true
+            }
+        }
+    }
+
+    companion object {
+        @Volatile
+        private var statusMigrado = false
+    }
+
 
 
 
@@ -85,12 +99,12 @@ class HomeViewModel @Inject constructor(
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
     val sobrepeso: StateFlow<List<Crianca>> = todasCriancas.map { lista ->
-        lista.filter { it.statusNutricional in listOf("Sobrepeso", "Obesidade", "Obesidade Grave") }
+        lista.filter { it.statusNutricional in listOf("Risco de sobrepeso", "Sobrepeso", "Obesidade", "Obesidade Grave") }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
     val pesoIdeal: StateFlow<List<Crianca>> = todasCriancas.map { lista ->
-        // GraphHistory.getClassificacao() grava "Peso Adequado" no Firestore.
-        lista.filter { it.statusNutricional == "Peso Adequado" }
+        // GraphHistory.getClassificacao() grava "Eutrofia" no Firestore.
+        lista.filter { it.statusNutricional in listOf("Eutrofia", "Peso Adequado") }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
     /**
@@ -103,9 +117,9 @@ class HomeViewModel @Inject constructor(
     val contadores: StateFlow<Contadores> = todasCriancas.map { lista ->
         Contadores(
             total      = lista.size,
-            pesoIdeal  = lista.count { it.statusNutricional == "Peso Adequado" },
+            pesoIdeal  = lista.count { it.statusNutricional in listOf("Eutrofia", "Peso Adequado") },
             baixoPeso  = lista.count { it.statusNutricional in listOf("Magreza", "Magreza Acentuada") },
-            sobrepeso  = lista.count { it.statusNutricional in listOf("Sobrepeso", "Obesidade", "Obesidade Grave") }
+            sobrepeso  = lista.count { it.statusNutricional in listOf("Risco de sobrepeso", "Sobrepeso", "Obesidade", "Obesidade Grave") }
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), Contadores())
 }

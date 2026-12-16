@@ -253,6 +253,7 @@
         <item name="android:gravity">center</item>
         <item name="android:textColor">@color/alert_pink_text</item>
         <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/text_size_md</item>
         <item name="android:lineSpacingExtra">@dimen/line_spacing_sm</item>
     </style>
 
@@ -271,6 +272,7 @@
         <item name="android:gravity">center</item>
         <item name="android:textColor">@color/alert_lavender_text</item>
         <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/text_size_md</item>
         <item name="android:lineSpacingExtra">@dimen/line_spacing_sm</item>
     </style>
 

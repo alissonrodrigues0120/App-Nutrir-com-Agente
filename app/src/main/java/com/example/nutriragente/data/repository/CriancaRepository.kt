@@ -3,6 +3,7 @@ package com.example.nutriragente.data.repository
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.FirebaseFirestore
 import com.example.nutriragente.data.model.Crianca
+import com.example.nutriragente.ui.home.GraphHistory
 import kotlinx.coroutines.tasks.await
 import javax.inject.Inject
 
@@ -76,6 +77,39 @@ class CriancaRepository @Inject constructor(
                 operation  = "deletePatient",
                 throwable  = e,
                 context    = mapOf("userId" to userId, "patientId" to patientId)
+            )
+            Result.failure(e)
+        }
+    }
+
+    // ==================== MIGRATION ====================
+
+    /**
+     * Recalcula e atualiza o statusNutricional de todos os registros do usuário
+     * com base no imcZScore armazenado, usando a nomenclatura atual.
+     *
+     * Idempotente: só grava quando o valor calculado difere do armazenado.
+     * Retorna a quantidade de documentos atualizados.
+     */
+    suspend fun migrarStatusNutricional(): Result<Int> {
+        return try {
+            val snapshot = criancaCollection.get().await()
+            var atualizados = 0
+            for (doc in snapshot.documents) {
+                val crianca = doc.toObject(Crianca::class.java) ?: continue
+                val novoStatus = GraphHistory.getClassificacao(crianca.imcZScore, crianca.idadeMeses)
+                if (novoStatus != crianca.statusNutricional) {
+                    doc.reference.update("statusNutricional", novoStatus).await()
+                    atualizados++
+                }
+            }
+            Result.success(atualizados)
+        } catch (e: Exception) {
+            RepositoryDiagnostics.logError(
+                repository = "CriancaRepository",
+                operation  = "migrarStatusNutricional",
+                throwable  = e,
+                context    = mapOf("userId" to userId)
             )
             Result.failure(e)
         }

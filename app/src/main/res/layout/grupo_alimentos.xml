@@ -28,18 +28,18 @@
                         android:text="Grupos de alimentos" />
 
                     <TextView
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginTop="@dimen/spacing_lg"
                         android:text="Os alimentos são divididos em grupos, cada um com seu poder nutritivo. Os principais grupos são estes:" />
 
                     <TextView
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginTop="@dimen/spacing_md"
                         android:layout_marginStart="@dimen/spacing_sm"
                         android:text="@string/group_food_two" />
 
                     <ImageView
-                        style="@style/ImageCenterLarge"
+                        style="@style/ImageCenter"
                         android:layout_marginTop="@dimen/spacing_xl"
                         android:src="@drawable/vegetables_two"
                         android:contentDescription="Ilustração de salada e legumes" />

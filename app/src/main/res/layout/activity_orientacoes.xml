@@ -33,11 +33,11 @@
             android:id="@+id/tv_orientacoes_subtitulo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingHorizontal="16dp"
-            android:paddingTop="16dp"
-            android:paddingBottom="4dp"
+            android:paddingHorizontal="@dimen/padding_lg"
+            android:paddingTop="@dimen/padding_lg"
+            android:paddingBottom="@dimen/spacing_xs"
             android:textColor="@color/gray_dark"
-            android:textSize="14sp"
+            android:textSize="@dimen/text_size_sm"
             android:textStyle="bold"
             tools:text="Orientações para 0 a 6 meses" />
 

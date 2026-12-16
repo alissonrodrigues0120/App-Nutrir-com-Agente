@@ -48,16 +48,13 @@
                         android:layout_marginBottom="@dimen/spacing_sm"
                         android:text="@string/about_food_intake" />
 
-                    <com.airbnb.lottie.LottieAnimationView
-                        android:id="@+id/healthy_or_junk_food"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginVertical="@dimen/spacing_sm"
-                        android:adjustViewBounds="true"
-                        android:scaleType="fitCenter"
-                        app:lottie_rawRes="@raw/healthy_or_junk_food"
-                        app:lottie_autoPlay="true"
-                        app:lottie_loop="true" />
+                    <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/spacing_sm"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/mulher_pensativa_alimentos" />
 
                     <LinearLayout
                         style="@style/AlertBoxBlue"

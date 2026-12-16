@@ -33,13 +33,13 @@
                     <TextView
                         style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_sm"
-                        android:text="Estes devem ser &lt;b&gt;amassados com o garfo&lt;/b&gt;, e desde o início devem ser &lt;b&gt;oferecidos de colher&lt;/b&gt;, iniciando com uma consistência pastosa (papas/purês) e, gradativamente, aumentar a consistência até chegar à alimentação da família." />
+                        android:text="@string/diversidade_alimentos" />
 
                     <!-- Texto 2 -->
                     <TextView
                         style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_sm"
-                        android:text="É importante lembrar que &lt;b&gt;não se deve misturar os alimentos&lt;/b&gt;, para que assim a criança possa conhecer o gosto de cada alimento." />
+                        android:text="@string/diversidade_alimentos_2" />
 
                     <!-- Imagem / Ilustração -->
                     <ImageView
@@ -52,7 +52,7 @@
 
                         <TextView
                             style="@style/TipTextMint"
-                            android:text="A introdução do &lt;b&gt;ovo cozido&lt;/b&gt; (clara e gema) pode ser introduzido ao completar &lt;b&gt;6 meses&lt;/b&gt;, mas é importante considerar a &lt;b&gt;história familiar de alergias alimentares&lt;/b&gt;." />
+                            android:text="@string/diversidade_alimentos_advice" />
                     </LinearLayout>
 
                 </LinearLayout>

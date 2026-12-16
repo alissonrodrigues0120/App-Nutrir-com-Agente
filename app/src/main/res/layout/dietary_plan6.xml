@@ -30,21 +30,19 @@
 
                     <!-- Intro text -->
                     <TextView
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_sm"
                         android:text="@string/intro_text" />
 
                     <!-- Items list -->
                     <TextView
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/items_list" />
 
                     <!-- Illustration -->
                     <ImageView
-                        android:layout_width="@dimen/image_size_xs"
-                        android:layout_height="@dimen/image_size_xs"
-                        android:layout_gravity="center"
+                        style="@style/ImageCenter"
                         android:layout_marginBottom="@dimen/spacing_lg"
                         android:contentDescription="@string/img_desc"
                         android:src="@drawable/pure_batata" />
@@ -57,7 +55,7 @@
                             android:text="@string/blue_card_title" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/blue_card_text" />
                     </LinearLayout>
 
@@ -69,7 +67,7 @@
                             android:text="@string/yellow_card_title" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/text6m" />
                     </LinearLayout>
 
@@ -81,11 +79,11 @@
                             android:text="@string/cian_card_title" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/papa_de_fruta" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/papa_salgada" />
                     </LinearLayout>
 

@@ -37,11 +37,8 @@
 
                     <!-- Imagem / Ilustração -->
                     <ImageView
-                        android:layout_width="@dimen/image_size_xs"
-                        android:layout_height="@dimen/image_size_xs"
-                        android:layout_gravity="center_horizontal"
-                        android:layout_marginVertical="@dimen/spacing_sm"
-                        android:src="@android:drawable/ic_menu_recent_history"
+                        style="@style/ImageCenter"
+                        android:src="@drawable/clock"
                         android:contentDescription="Ilustração de relógio" />
 
                     <!-- Card de dica (menta) -->

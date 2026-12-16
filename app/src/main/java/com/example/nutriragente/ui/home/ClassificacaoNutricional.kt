@@ -32,9 +32,9 @@ sealed class ClassificacaoNutricional {
 // Função de conversão
 fun String.toClassificacao(): ClassificacaoNutricional {
     return when (this) {
-        "Peso Adequado" -> ClassificacaoNutricional.Adequado
+        "Eutrofia", "Peso Adequado" -> ClassificacaoNutricional.Adequado
         in listOf("Magreza", "Magreza Acentuada") -> ClassificacaoNutricional.Magreza
-        in listOf("Sobrepeso", "Obesidade", "Obesidade Grave") -> ClassificacaoNutricional.ExcessoPeso
+        in listOf("Risco de sobrepeso", "Sobrepeso", "Obesidade", "Obesidade Grave") -> ClassificacaoNutricional.ExcessoPeso
         else -> ClassificacaoNutricional.Adequado
     }
 }

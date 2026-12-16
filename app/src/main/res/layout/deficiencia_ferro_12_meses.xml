@@ -44,7 +44,7 @@
                         android:text="A deficiência de vitamina A pode provocar problemas graves nos olhos da criança e levá-la à cegueira. Além de proteger a visão, a vitamina A diminui o risco de diarreia, de infecções respiratórias e ajuda no crescimento e desenvolvimento da criança.\n\nAs crianças de 6 meses a 5 anos que residem em área de risco para a deficiência de vitamina A devem ser suplementadas." />
 
                     <ImageView
-                        style="@style/ImageCenterLarge"
+                        style="@style/ImageCenter"
                         android:layout_marginTop="@dimen/spacing_xxl"
                         android:contentDescription="Ilustração de criança recebendo suplemento"
                         android:src="@drawable/vitamina_a" />
@@ -67,12 +67,12 @@
                                 android:text="Suplementação" />
 
                             <TextView
-                                style="@style/TextBodySmall"
+                                style="@style/TextBody"
                                 android:layout_marginTop="@dimen/spacing_lg"
                                 android:text="@string/supplementation_details_12_to_59_months_html" />
 
                             <TextView
-                                style="@style/TextBodySmall"
+                                style="@style/TextBody"
                                 android:layout_marginTop="@dimen/spacing_lg"
                                 android:textAlignment="center"
                                 android:text="@string/footer_supplementation_bold_html" />

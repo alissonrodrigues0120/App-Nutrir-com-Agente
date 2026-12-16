@@ -39,7 +39,7 @@
                         android:text="@string/paragraph_2" />
 
                     <ImageView
-                        style="@style/ImageCenterSmall"
+                        style="@style/ImageCenter"
                         android:layout_marginTop="@dimen/spacing_xxl"
                         android:layout_marginBottom="@dimen/spacing_xxl"
                         android:contentDescription="@string/ice_cream_icon_desc"

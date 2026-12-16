@@ -40,9 +40,7 @@
                         android:text="@string/dica_uso_moderado_sal" />
 
                     <ImageView
-                        android:layout_width="@dimen/image_size_xs"
-                        android:layout_height="@dimen/image_size_xs"
-                        android:layout_gravity="center_horizontal"
+                        style="@style/ImageCenter"
                         android:layout_marginTop="@dimen/spacing_lg"
                         android:layout_marginBottom="@dimen/spacing_xxl"
                         android:src="@drawable/sorvete"
@@ -52,7 +50,6 @@
 
                         <TextView
                             style="@style/AlertTextBlue"
-                            android:textSize="@dimen/text_size_body_small"
                             android:text="@string/alerta_mel_contraindicado" />
                     </LinearLayout>
 

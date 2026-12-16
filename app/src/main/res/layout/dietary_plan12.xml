@@ -32,68 +32,68 @@
                     <!-- Parágrafo introdutório -->
                     <TextView
                         android:id="@+id/intro_feeding_12m"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/feeding_intro_12m" />
 
                     <!-- Lista / itens (bullets) -->
                     <TextView
                         android:id="@+id/breakfast"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBodyBold"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/breakfast" />
 
                     <TextView
                         android:id="@+id/breakfastconteudo"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/breakfast_cont" />
 
                     <TextView
                         android:id="@+id/mid_morning_snack"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBodyBold"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/mid_morning_snack" />
 
                     <TextView
                         android:id="@+id/mid_morning_snackconteudo"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/mid_morning_snack_cont" />
 
                     <TextView
                         android:id="@+id/lunch_and_dinner"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBodyBold"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/lunch_and_dinner" />
 
                     <TextView
                         android:id="@+id/lunch_and_dinnerconteudo"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/lunch_and_dinnercont" />
 
                     <TextView
                         android:id="@+id/afternoon_snack"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBodyBold"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/afternoon_snack" />
 
                     <TextView
                         android:id="@+id/afternoon_snackconteudo"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/afternoon_snackcont" />
 
                     <TextView
                         android:id="@+id/beforesleeping"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBodyBold"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/beforesleeping" />
 
                     <TextView
                         android:id="@+id/beforesleepingcont"
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/beforesleepingcont" />
 
@@ -113,7 +113,7 @@
                             android:text="@string/blue_card_title" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/almoçoejanta12" />
 
                         <TextView
@@ -122,7 +122,7 @@
                             android:text="Consistência" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="Ofereça os alimenteos em pedaços maiores na mesma consistência da comida da família." />
                     </LinearLayout>
 
@@ -130,7 +130,7 @@
                     <LinearLayout style="@style/SchemeBoxGold">
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:layout_gravity="center_horizontal"
                             android:text="@string/goldentext" />
                     </LinearLayout>
@@ -146,7 +146,7 @@
                     <LinearLayout style="@style/SchemeBoxCyan">
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:layout_gravity="center_horizontal"
                             android:text="@string/ciantext12" />
                     </LinearLayout>

@@ -111,7 +111,7 @@
                             android:orientation="horizontal"
                             android:gravity="center">
 
-                            <!-- Peso Ideal -->
+                            <!-- Eutrofia -->
                             <LinearLayout
                                 android:layout_width="0dp"
                                 android:layout_height="wrap_content"
@@ -128,7 +128,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:gravity="center"
-                                    android:text="Peso Ideal"
+                                    android:text="Eutrofia"
                                     android:textSize="12sp"
                                     android:textStyle="bold"
                                     android:layout_marginTop="8dp" />
@@ -194,7 +194,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:gravity="center"
-                                    android:text="Sobrepeso"
+                                    android:text="Risco de sobrepeso"
                                     android:textSize="12sp"
                                     android:textStyle="bold"
                                     android:layout_marginTop="8dp" />

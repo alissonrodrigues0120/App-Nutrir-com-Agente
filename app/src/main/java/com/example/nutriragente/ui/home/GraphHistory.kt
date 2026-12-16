@@ -31,10 +31,10 @@ object GraphHistory {
      */
     fun getClassificacao(zScore: Double, @Suppress("UNUSED_PARAMETER") idadeMeses: Int = 0): String {
         return when {
-            zScore >= 3.0  -> "Obesidade Grave"
-            zScore >= 2.0  -> "Obesidade"
-            zScore >= 1.0  -> "Sobrepeso"
-            zScore >= -2.0 -> "Peso Adequado"
+            zScore >= 3.0  -> "Obesidade"
+            zScore >= 2.0  -> "Sobrepeso"
+            zScore >= 1.0  -> "Risco de sobrepeso"
+            zScore >= -2.0 -> "Eutrofia"
             zScore >= -3.0 -> "Magreza"
             else           -> "Magreza Acentuada"
         }

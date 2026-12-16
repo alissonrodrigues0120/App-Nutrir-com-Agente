@@ -30,21 +30,19 @@
 
                     <!-- Intro text -->
                     <TextView
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_sm"
                         android:text="@string/intro_text_7_11" />
 
                     <!-- Items list -->
                     <TextView
-                        style="@style/TextBodySmall"
+                        style="@style/TextBody"
                         android:layout_marginBottom="@dimen/spacing_md"
                         android:text="@string/items_list_7_11" />
 
                     <!-- Illustration -->
                     <ImageView
-                        android:layout_width="@dimen/image_size_xs"
-                        android:layout_height="@dimen/image_size_xs"
-                        android:layout_gravity="center"
+                        style="@style/ImageCenter"
                         android:layout_marginBottom="@dimen/spacing_lg"
                         android:contentDescription="@string/img_desc"
                         android:src="@drawable/pure_batata" />
@@ -57,11 +55,11 @@
                             android:text="@string/blue_card_title" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/blue_card_text_7_11" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/blue_card_text_7_112" />
                     </LinearLayout>
 
@@ -73,7 +71,7 @@
                             android:text="@string/yellow_card_title" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="@string/text7m" />
                     </LinearLayout>
 
@@ -89,7 +87,7 @@
                             android:text="7 a 8 meses" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="Ofereça alimentos menos amassados do que antes ou bem picados, de acordo com a aceitação da criança." />
 
                         <TextView
@@ -97,7 +95,7 @@
                             android:text="9 a 11 meses" />
 
                         <TextView
-                            style="@style/TextBodySmall"
+                            style="@style/TextBody"
                             android:text="A criança já pode receber alimentos picados na mesma consistência dos alimentos da família. As carnes podem ser desfiadas." />
                     </LinearLayout>
 

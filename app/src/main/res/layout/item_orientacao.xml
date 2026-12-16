@@ -28,16 +28,16 @@
             android:gravity="center"
             android:minHeight="48dp"
             android:textColor="@color/color_text_black"
-            android:textSize="16sp"
+            android:textSize="@dimen/text_size_md"
             android:textStyle="bold"
             tools:text="@string/orientacoes_card_beneficios_crianca" />
 
         <!-- ImageView para o ícone da orientação -->
         <ImageView
             android:id="@+id/iv_orientacao_icon"
-            android:layout_width="100dp"
-            android:layout_height="100dp"
-            android:layout_marginTop="8dp"
+            android:layout_width="@dimen/icon_size"
+            android:layout_height="@dimen/icon_size"
+            android:layout_marginTop="@dimen/spacing_sm"
             android:scaleType="fitCenter"
             tools:src="@drawable/bebe_fruta_icone"
             android:contentDescription="@string/orientacoes_card_beneficios_crianca" />
